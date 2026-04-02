@@ -1,5 +1,6 @@
 Name: Anjali Goswami
-Roll Number: YOUR_ROLL_NO
+Roll Number: 123
 Branch: CSE
-Semester: YOUR_SEM
-Email: your_email@example.com
+Semester: 6
+Email: anjali@gmail.com
+Skills: HTML, CSS, JavaScript
